@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "name": "Chat UI Refresh",
+  "identifier": "chat_ui_refresh",
+  "author": "sodrmf",
+  "github": "https://github.com/sodrmf/lumiverse-chat-ui",
+  "homepage": "https://github.com/sodrmf/lumiverse-chat-ui",
+  "description": "미니멀한 화이트/무채색 채팅 UI: 고정 헤더, 넓은 AI 본문, 회색 말풍선, 둥근 입력창, 바텀 시트 메뉴, 설정 패널.",
+  "permissions": [],
+  "entry_frontend": "dist/frontend.js",
+  "minimum_lumiverse_version": "1.2.5"
+}
